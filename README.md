@@ -11,7 +11,9 @@ over every consequential action.
 > analysis, AML triage, plain-English rule authoring, AI-drafted compliance artifacts, and case
 > management). Built with Next.js, TypeScript, Postgres (Supabase), and the Claude API.
 
-![Portfolio dashboard](docs/screenshots/portfolio.png)
+![Credit Risk & Compliance Platform — walkthrough](docs/demo.gif)
+
+<sub>▶ Animated walkthrough. A higher-quality MP4 is in [`docs/demo.mp4`](docs/demo.mp4).</sub>
 
 ---
 
